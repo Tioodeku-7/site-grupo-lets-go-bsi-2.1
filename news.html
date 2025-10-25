@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Let's Go BSI — Notícias</title>
+  <meta name="description" content="Fique por dentro das últimas notícias sobre o curso de Sistemas de Informação.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="theme-auto">
+  <a class="skip-link" href="#principal">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand__logo" aria-hidden="true">⌘</span><span class="brand__name">Let's Go BSI</span></a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="news.html">Notícias</a>
+        <a href="page2.html">Portal</a>
+        <a href="page3.html">Promoção</a>
+        <button class="btn btn--ghost theme-btn" type="button" id="themeBtn" aria-label="Alternar tema">
+          <i class="fa-solid fa-circle-half-stroke"></i><span> Tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="hero" aria-label="Seção de Notícias">
+      <div class="hero__bg" style="background-image: url('Noticias_letsgo.jpeg');" role="img" aria-label="Ilustração sobre tecnologia e notícias com o texto Let's Go BSI"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">Notícias do Curso de <em>BSI</em></h1>
+        <p class="hero__subtitle">Noticias de tecnologia!</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#noticias"><i class="fa-solid fa-newspaper"></i> Ver Notícias</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="noticias" class="section">
+      <div class="container">
+        <h2>Últimas Notícias</h2>
+        <div class="news-grid">
+          <article class="news-card">
+            <a href="noticia1.html" aria-label="Ler Notícia: DESBLOQUEIE SEU POTENCIAL">
+              <img loading="lazy" src="Noticia1.jpeg" alt="Imagem ilustrativa da notícia 1">
+              <h3>DESBLOQUEIE SEU POTENCIAL</h3>
+              <p class="news-date">Data: 07/10/2025</p>
+              <p>Desbloqueie seu Potencial: Como o Curso de BSI pode Transformar sua Carreira em Tecnologia</p>
+            </a>
+          </article>
+          <article class="news-card">
+            <a href="noticia2.html" aria-label="Ler Notícia: A CARREIRA DOS SEUS SONHOS">
+              <img loading="lazy" src="Noticia2.jpeg" alt="Imagem ilustrativa da notícia 2">
+              <h3>A CARREIRA DOS SEUS SONHOS</h3>
+              <p class="news-date">Data: 13/10/2025</p>
+              <p>A Carreira dos Seus Sonhos: Como o Curso de BSI pode Ajudá-lo a Alcançar seus Objetivos</p>
+            </a>
+          </article>
+          <article class="news-card">
+            <a href="noticia3.html" aria-label="Ler Notícia: INOVAÇÃO E TECNOLOGIA">
+              <img loading="lazy" src="Noticia3.jpeg" alt="Imagem ilustrativa da notícia 3">
+              <h3>INOVAÇÃO E TECNOLOGIA</h3>
+              <p class="news-date">Data: 11/10/2025</p>
+              <p>Inovação e Tecnologia: Como o Curso de Sistemas de Informação pode Impulsionar sua Carreira</p>
+            </a>
+          </article>
+          <article class="news-card">
+            <a href="noticia4.html" aria-label="Ler Notícia: O QUE VOCÊ PODE ESPERAR DO CURSO DE BSI">
+              <img loading="lazy" src="Noticia4.jpeg" alt="Imagem ilustrativa da notícia 4">
+              <h3>O QUE VOCÊ PODE ESPERAR DO CURSO DE BSI</h3>
+              <p class="news-date">Data: 12/10/2025</p>
+              <p>O que Você Pode Esperar do Curso de BSI: Uma Visão Geral sobre as Oportunidades e Desafio</p>
+            </a>
+          </article>
+          <article class="news-card">
+            <a href="noticia5.html" aria-label="Ler Notícia: Título da Notícia 5">
+              <img loading="lazy" src="Noticia5.jpeg" alt="Imagem ilustrativa da notícia 5">
+              <h3>MUDANDO O JOGO COM TECNOLOGIA</h3>
+              <p class="news-date">Data: 05/10/2025</p>
+              <p>Mudando o Jogo com Tecnologia: Por que o Curso de BSI é a Escolha Certa para Você</p>
+            </a>
+          </article>
+          <article class="news-card">
+            <a href="noticia6.html" aria-label="Ler Notícia: Título da Notícia 6">
+              <img loading="lazy" src="Noticia6.jpeg" alt="Imagem ilustrativa da notícia 6">
+              <h3>BSI</h3>
+              <p class="news-date">Data: 20/10/2025</p>
+              <p>BSI: O Curso que Você Precisa para Ser um Profissional em Alta Demanda no Mercado</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <small>© <span id="year"></span> Let's Go BSI — Todos os direitos reservados.</small>
+      <a href="#" class="backtop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

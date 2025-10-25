@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Let's Go BSI — Título da Notícia 1</title>
+  <meta name="description" content="Detalhes completos sobre Título da Notícia 1 do curso de Sistemas de Informação.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="theme-auto">
+  <div class="background-animation">
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+  </div>
+
+  <a class="skip-link" href="#principal">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand__logo" aria-hidden="true">⌘</span><span class="brand__name">Let's Go BSI</span></a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="news.html">Notícias</a>
+        <a href="page2.html">Portal</a>
+        <a href="page3.html">Promoção</a>
+        <button class="btn btn--ghost theme-btn" type="button" id="themeBtn" aria-label="Alternar tema">
+          <i class="fa-solid fa-circle-half-stroke"></i><span> Tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="hero" aria-label="Detalhes da Notícia 1">
+      <div class="hero__bg" style="background-image: url('Noticias_letsgo.jpeg');" role="img" aria-label="Ilustração sobre tecnologia e notícias"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">DESBLOQUEIE SEU POTENCIAL <em>(07/10/2025)</em></h1>
+        <p class="hero__subtitle">Como o Curso de BSI pode Transformar sua Carreira em Tecnologia.</p> <!-- Simplifiquei o subtítulo -->
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="news.html"><i class="fa-solid fa-arrow-left"></i> Voltar para Notícias</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="detalhes" class="section">
+      <div class="container">
+        <div class="news-details"> <!-- Novo container para o layout -->
+          <div class="news-image">
+            <img loading="lazy" src="Noticia1.jpeg" alt="Imagem ilustrativa da Notícia 1">
+          </div>
+          <div class="news-text">
+            <h2>DESBLOQUEIE SEU POTENCIAL</h2>
+            <p class="news-date">Data: 07/10/2025</p>
+            <p> <!-- Texto simplificado para você editar depois -->
+              Você tem curiosidade por tecnologia, gosta de resolver problemas e sonha em trabalhar com algo que realmente faça diferença? Então o curso de Bacharelado em Sistemas de Informação (BSI) é o caminho ideal para desbloquear todo o seu potencial!
+Em BSI, você aprende a dominar ferramentas e linguagens de programação, mas também vai muito além: desenvolve uma visão estratégica sobre como a tecnologia transforma negócios, pessoas e o mundo. A formação combina prática e teoria para preparar você para o mercado mais promissor da atualidade — o da transformação digital.
+Ao longo da graduação, você vai se tornar capaz de criar sistemas inteligentes, gerenciar projetos inovadores e entender o impacto real da tecnologia nas empresas. Com BSI, você não apenas acompanha as mudanças — você é quem as lidera.
+🚀 Desperte seu potencial, construa sua carreira e seja o profissional que o futuro precisa.
+            </p>
+            <!-- Você pode adicionar mais parágrafos ou elementos aqui quando quiser -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <small>© <span id="year"></span> Let's Go BSI — 2025 </small>
+      <a href="#" class="backtop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>
+    // Script simples para animar o fade-in
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach((section, index) => {
+        setTimeout(() => {
+          section.style.opacity = 1;
+          section.style.transform = 'none';
+        }, 300 * index);
+      });
+    });
+  </script>
+</body>
+</html>

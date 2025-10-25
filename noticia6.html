@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Let's Go BSI — Título da Notícia 5</title>
+  <meta name="description" content="Detalhes completos sobre Título da Notícia 5 do curso de Sistemas de Informação.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .news-details {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      padding: 2rem;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease;
+    }
+    
+    .news-details:hover {
+      transform: translateY(-5px);
+    }
+    
+    .news-image {
+      flex: 1;
+      max-width: 50%;
+    }
+    
+    .news-image img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+    }
+    
+    .news-text {
+      flex: 1;
+      max-width: 50%;
+    }
+    
+    @media (max-width: 768px) {
+      .news-details {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      .news-image, .news-text {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body class="theme-auto">
+  <div class="background-animation">
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+  </div>
+
+  <a class="skip-link" href="#principal">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand__logo" aria-hidden="true">⌘</span><span class="brand__name">Let's Go BSI</span></a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="news.html">Notícias</a>
+        <a href="page2.html">Portal</a>
+        <a href="page3.html">Promoção</a>
+        <button class="btn btn--ghost theme-btn" type="button" id="themeBtn" aria-label="Alternar tema">
+          <i class="fa-solid fa-circle-half-stroke"></i><span> Tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="hero" aria-label="Detalhes da Notícia 5">
+      <div class="hero__bg" style="background-image: url('Noticias_letsgo.jpeg');" role="img" aria-label="Ilustração sobre tecnologia e notícias"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">BSI <em>(20/10/2025)</em></h1>
+        <p class="hero__subtitle">O Curso que Você Precisa para Ser um Profissional em Alta Demanda no Mercado</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="news.html"><i class="fa-solid fa-arrow-left"></i> Voltar para Notícias</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="detalhes" class="section">
+      <div class="container">
+        <div class="news-details">
+          <div class="news-image">
+            <img loading="lazy" src="Noticia6.jpeg" alt="Imagem ilustrativa da Notícia 5">
+          </div>
+          <div class="news-text">
+            <h2>BSI</h2>
+            <p class="news-date">Data: 20/10/2025</p>
+            <p>
+              O mercado de tecnologia está em expansão constante — e faltam profissionais qualificados. Se você quer uma carreira sólida, bem remunerada e cheia de oportunidades, o curso de Sistemas de Informação é a escolha certa.
+Com BSI, você aprende a unir tecnologia e gestão, dominando desde o desenvolvimento de software até a análise de dados e a segurança da informação. As empresas buscam justamente esse perfil: profissionais que saibam programar, mas também entendam o funcionamento dos negócios.
+Ao se formar, você estará preparado para atuar em diferentes áreas — como desenvolvimento, consultoria, inovação e liderança de equipes. E o melhor: com altíssima empregabilidade e crescimento acelerado.
+💡 O futuro é digital — e quem faz parte dele começa agora em BSI.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <small>© <span id="year"></span> Let's Go BSI — Todos os direitos reservados.</small>
+      <a href="#" class="backtop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach((section, index) => {
+        setTimeout(() => {
+          section.style.opacity = 1;
+          section.style.transform = 'none';
+        }, 300 * index);
+      });
+    });
+  </script>
+</body>
+</html>

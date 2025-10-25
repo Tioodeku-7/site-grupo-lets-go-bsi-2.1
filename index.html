@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Let's Go BSI</title>
+  <meta name="description" content="Informações, professores, disciplinas e carreiras da graduação em Sistemas de Informação.">
+  <meta name="theme-color" content="#0B1220">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Lucide (ícones das áreas) -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Bolinhas de fundo (mantidas no escuro) -->
+  <div class="background-animation">
+    <div class="ball"></div><div class="ball"></div><div class="ball"></div><div class="ball"></div><div class="ball"></div>
+  </div>
+
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Principal">
+      <!-- Esquerda: Logo + Nome -->
+      <a href="#conteudo" class="logo">
+        <img src="logo.png" alt="Logo Let's Go BSI" class="logo-img" />
+        <span class="logo-text">LET'S GO BSI</span>
+      </a>
+
+      <!-- Direita: Menu + Tema -->
+      <div class="nav-right">
+        <div class="menu-links">
+          <a href="#conteudo">HOME</a>
+          <a href="#areas-ti">ÁREAS</a>
+          <a href="#profissoes-ti">SALÁRIOS</a>
+          <a href="#cadastro">SE INSCREVA</a>
+          <a href="alunos.html">ALUNOS</a>
+        </div>
+        <button class="btn theme-btn" type="button" id="themeBtn" aria-label="Alternar tema">
+          <i class="fa-solid fa-moon"></i><span> Tema</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO (imagem tecnológica + overlay) -->
+    <section class="hero" aria-label="Seção de destaque">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">
+          Venha para o curso de <em> BSI </em>
+        </h1>
+        <p class="hero__subtitle">
+          Aqui você aprende com profissionais capacitados, pratica em laboratórios de informática, conta com monitorias e participa de projetos que ampliam seu network e te preparam para o mercado de trabalho.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOBRE (texto original + imagem ao lado) -->
+    <section id="sobre" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Sobre o curso</h2>
+          <p class="sobre-curso">O Bacharelado em Sistemas de Informação é uma formação que abrange diversas áreas dentro da tecnologia. Com uma duração de 4 anos distribuídos em 8 semestres e aulas presenciais você sai com conhecimento suficiente para entrar no mercado de trabalho.</p>
+        </div>
+        <figure class="media">
+          <img src="inicial.jpg" alt="Ambiente de tecnologia">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ÁREAS (ícones no topo de cada card) -->
+    <section id="areas-ti" class="section">
+      <div class="container">
+        <h2>Áreas de Atuação na TI</h2>
+        <div class="cards-container">
+          <div class="card" data-original="Dentro do Desenvolvimento Web você pode atuar como front-end, back-end ou full-stack. As linguagens mais utilizadas são HTML, CSS e JavaScript e frameworks React e Node.js." data-toggle="Curiosidade: O mercado de web full-stack é o mais buscado atualmente.">
+            <i data-lucide="code" class="ico"></i>
+            <h3>Desenvolvimento Web</h3>
+            <p>Dentro do Desenvolvimento Web você pode atuar como front-end, back-end ou full-stack. As linguagens mais utilizadas são HTML, CSS e JavaScript e frameworks React e Node.js.</p>
+          </div>
+
+          <div class="card" data-original="Na área de dados você pode atuar como analista, engenheiro ou cientista de dados, coletando, tratando e interpretando informações para apoiar decisões estratégicas. Algumas ferramentas utilizadas são MySQL, PostgreSQL, Python e Power BI." data-toggle="Curiosidade: Profissionais de dados estão entre os mais bem pagos do setor de TI.">
+            <i data-lucide="bar-chart-3" class="ico"></i>
+            <h3>Ciência e Análise de Dados</h3>
+            <p>Na área de dados você pode atuar como analista, engenheiro ou cientista de dados, coletando, tratando e interpretando informações para apoiar decisões estratégicas. Algumas ferramentas utilizadas são MySQL, PostgreSQL, Python e Power BI.</p>
+          </div>
+
+          <div class="card" data-original="Na Cibersegurança você protege sistemas e redes contra ataques e invasões, atuando na prevenção, detecção e resposta a ameaças digitais. O Kali Linux, Wireshark, Metasploit e Nessus são muito utilizados." data-toggle="Curiosidade: Profissionais de cibersegurança têm alta demanda em bancos e fintechs.">
+            <i data-lucide="shield" class="ico"></i>
+            <h3>Cibersegurança</h3>
+            <p>Na Cibersegurança você protege sistemas e redes contra ataques e invasões, atuando na prevenção, detecção e resposta a ameaças digitais. O Kali Linux, Wireshark, Metasploit e Nessus são muito utilizados.</p>
+          </div>
+
+          <div class="card" data-original="Aqui você gerencia servidores e serviços online com plataformas como AWS, Azure, Google Cloud e Docker." data-toggle="Curiosidade: Computação em nuvem cresce cerca de 20% ao ano em demanda profissional.">
+            <i data-lucide="cloud" class="ico"></i>
+            <h3>Computação em Nuvem</h3>
+            <p>Aqui você gerencia servidores e serviços online com plataformas como AWS, Azure, Google Cloud e Docker.</p>
+          </div>
+
+          <div class="card" data-original="O Suporte de TI resolve problemas de hardware e software utilizando ferramentas como Windows Server, Linux, Active Directory e softwares de help desk." data-toggle="Curiosidade: Suporte de TI é porta de entrada para várias carreiras em tecnologia.">
+            <i data-lucide="settings" class="ico"></i>
+            <h3>Suporte Técnico e Infraestrutura</h3>
+            <p>O Suporte de TI resolve problemas de hardware e software utilizando ferramentas como Windows Server, Linux, Active Directory e softwares de help desk.</p>
+          </div>
+
+          <div class="card" data-original="Com a IA você pode criar soluções que aprendem com dados, explorando algoritmos, automação e chatbots inteligentes como o ChatGPT." data-toggle="Curiosidade: IA e Machine Learning são as áreas de maior inovação atualmente.">
+            <i data-lucide="cpu" class="ico"></i>
+            <h3>Inteligência Artificial e Machine Learning</h3>
+            <p>Com a IA você pode criar soluções que aprendem com dados, explorando algoritmos, automação e chatbots inteligentes como o ChatGPT.</p>
+          </div>
+
+          <div class="card" data-original="Nessa área você desenvolve aplicativos para Android e iOS usando ferramentas como Flutter, React Native, Kotlin e Swift." data-toggle="Curiosidade: Desenvolvimento Mobile é estratégico devido ao crescimento de apps em dispositivos móveis.">
+            <i data-lucide="smartphone" class="ico"></i>
+            <h3>Desenvolvimento Mobile</h3>
+            <p>Nessa área você desenvolve aplicativos para Android e iOS usando ferramentas como Flutter, React Native, Kotlin e Swift.</p>
+          </div>
+
+          <div class="card" data-original="O gestor de Projetos de TI é responsável por planejar, organizar e liderar equipes de tecnologia com metodologias ágeis como Scrum, Kanban, Jira e PMBOK." data-toggle="Curiosidade: Gestão de projetos exige habilidades técnicas e de liderança.">
+            <i data-lucide="briefcase" class="ico"></i>
+            <h3>Gestão de Projetos em TI</h3>
+            <p>O gestor de Projetos de TI é responsável por planejar, organizar e liderar equipes de tecnologia com metodologias ágeis como Scrum, Kanban, Jira e PMBOK.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SALÁRIOS -->
+    <section id="profissoes-ti" class="section">
+      <div class="container">
+        <h2>Descubra os Salários Médios das Profissões em TI</h2>
+        <div class="cards-container cards-salarios">
+          <div class="card" onclick="toggleSalary(this, 'R$ 12.202,20', 'Analista de Dados Sênior')"><h3>Analista de Dados Sênior</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 5.614', 'Desenvolvedor Front-End')"><h3>Desenvolvedor Front-End</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 18.202', 'Especialista em Cibersegurança')"><h3>Especialista em Cibersegurança</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 6.000', 'Engenheiro de Dados')"><h3>Engenheiro de Dados</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 20.000', 'Arquiteto de Soluções')"><h3>Arquiteto de Soluções</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 13.000', 'Desenvolvedor Mobile Sênior')"><h3>Desenvolvedor Mobile Sênior</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 15.000', 'Engenheiro de Machine Learning')"><h3>Engenheiro de Machine Learning</h3></div>
+          <div class="card" onclick="toggleSalary(this, 'R$ 6.516', 'Desenvolvedor Back-End')"><h3>Desenvolvedor Back-End</h3></div>
+        </div>
+      </div>
+    </section>
+
+<!-- QUIZ DE ÁREA DE INTERESSE -->
+<section id="quiz" class="section">
+  <div class="container quiz-container">
+    <h2>Descubra sua Área Ideal na Tecnologia</h2>
+    <p class="quiz-intro">Responda algumas perguntas rápidas e descubra qual área da TI mais combina com o seu perfil!</p>
+    
+    <div class="quiz-box">
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+      <p id="quiz-question" class="quiz-question">Carregando pergunta...</p>
+      <div class="quiz-buttons">
+        <button id="btn-sim" class="btn btn--primary">Sim</button>
+        <button id="btn-nao" class="btn btn--secondary">Não</button>
+      </div>
+    </div>
+
+    <div id="resultado" class="quiz-resultado"></div>
+  </div>
+</section>
+
+
+    <!-- CADASTRO -->
+    <section id="cadastro" class="section">
+      <div class="container">
+        <h2>Quer saber mais sobre a carreira em TI?</h2>
+        <p class="cadastro__lead">Cadastre-se para receber conteúdos exclusivos sobre o curso e oportunidades na área de tecnologia.</p>
+        <form class="form form--cadastro">
+          <input type="text" placeholder="Seu nome" required>
+          <input type="email" placeholder="Seu e-mail" required>
+          <select required>
+            <option value="cloud">Área de Interesse</option>
+            <option value="desenvolvimento-web">Desenvolvimento Web</option>
+            <option value="dados">Ciência de Dados</option>
+            <option value="ciberseguranca">Cibersegurança</option>
+            <option value="cloud">Computação em Nuvem</option>
+            <option value="cloud">Suporte TI</option>
+            <option value="cloud">Inteligência Artificial e Machine Learning</option>
+            <option value="cloud">Desenvolvimento Mobile</option>
+            <option value="cloud">Gestão de Projetos em TI</option>
+            <option value="cloud">Outro</option>
+          </select>
+          <button type="submit" class="btn btn--primary">ENVIAR</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <small>© <span id="year"></span> Let's Go BSI  </small>
+      <a href="#conteudo" class="backtop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+
+<script>
+const perguntas = [
+  "Você gosta de resolver problemas lógicos e criar soluções visuais e funcionais?",
+  "Tem facilidade em lidar com cálculos, dados e tabelas?",
+  "Curte descobrir erros ou vulnerabilidades e pensar como um hacker do bem?",
+  "Gosta de trabalhar em equipe e colaborar em projetos grandes?",
+  "Prefere liderar equipes e organizar tarefas e cronogramas?",
+  "Se considera criativo(a) e curioso(a) para explorar novas ideias e tecnologias?",
+  "Gosta de mexer com servidores, infraestrutura ou redes?",
+  "Se sente confortável com inteligência artificial, automação e algoritmos?",
+  "Tem interesse em criar aplicativos para celular?",
+  "Se sente bem em ambientes que exigem raciocínio estratégico e tomada de decisão?"
+];
+
+let respostas = [];
+let atual = 0;
+
+const perguntaBox = document.getElementById("quiz-question");
+const progress = document.querySelector(".progress");
+const resultado = document.getElementById("resultado");
+const btnSim = document.getElementById("btn-sim");
+const btnNao = document.getElementById("btn-nao");
+
+function mostrarPergunta() {
+  if (atual < perguntas.length) {
+    perguntaBox.style.opacity = 0;
+    setTimeout(() => {
+      perguntaBox.textContent = perguntas[atual];
+      perguntaBox.style.opacity = 1;
+    }, 200);
+    progress.style.width = `${((atual + 1) / perguntas.length) * 100}%`;
+  } else {
+    analisarRespostas();
+  }
+}
+
+function registrarResposta(resposta) {
+  respostas.push(resposta);
+  atual++;
+  mostrarPergunta();
+}
+
+function analisarRespostas() {
+  let area = "Tecnologia da Informação (geral)";
+  if (respostas[0] === "sim" && respostas[3] === "sim") area = "Desenvolvimento Web";
+  else if (respostas[1] === "sim" && respostas[9] === "sim") area = "Ciência e Análise de Dados";
+  else if (respostas[2] === "sim" && respostas[9] === "sim") area = "Cibersegurança";
+  else if (respostas[6] === "sim" && respostas[3] === "sim") area = "Computação em Nuvem";
+  else if (respostas[6] === "sim" && respostas[0] === "sim") area = "Suporte Técnico e Infraestrutura";
+  else if (respostas[7] === "sim" && respostas[5] === "sim") area = "Inteligência Artificial e Machine Learning";
+  else if (respostas[8] === "sim" && respostas[5] === "sim") area = "Desenvolvimento Mobile";
+  else if (respostas[4] === "sim" && respostas[9] === "sim") area = "Gestão de Projetos em TI";
+
+  document.querySelector(".quiz-box").style.display = "none";
+  resultado.innerHTML = `
+    💡 Você tem o perfil ideal para <strong>${area}</strong>!<br><br>
+    Cadastre-se para receber conteúdos e oportunidades sobre essa carreira.
+  `;
+  resultado.scrollIntoView({ behavior: "smooth" });
+}
+
+btnSim.addEventListener("click", () => registrarResposta("sim"));
+btnNao.addEventListener("click", () => registrarResposta("nao"));
+
+mostrarPergunta();
+</script>
+
+  <script>
+    // Lucide
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+
+    // Toggle curiosidade nas Áreas
+    document.addEventListener('click', (e) => {
+      const card = e.target.closest('#areas-ti .card');
+      if (!card) return;
+      const p = card.querySelector('p');
+      if (!p) return;
+      p.textContent = (p.textContent === card.dataset.original) ? card.dataset.toggle : card.dataset.original;
+    });
+
+    // Toggle salário
+    function toggleSalary(card, salary, profession) {
+      const h3 = card.querySelector('h3');
+      h3.style.opacity = 0;
+      setTimeout(() => {
+        h3.textContent = (h3.textContent === profession) ? `Salário médio: ${salary}/mês` : profession;
+        h3.style.opacity = 1;
+      }, 180);
+    }
+
+    // Ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Tema claro/escuro com persistência (ícone sol/lua)
+    const themeBtn = document.getElementById('themeBtn');
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme');
+    if (saved === 'light') {
+      root.classList.add('light');
+      themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i><span> Tema</span>';
+    }
+    themeBtn.addEventListener('click', () => {
+      const isLight = root.classList.toggle('light');
+      themeBtn.innerHTML = isLight
+        ? '<i class="fa-solid fa-sun"></i><span> Tema</span>'
+        : '<i class="fa-solid fa-moon"></i><span> Tema</span>';
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>
